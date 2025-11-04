@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Vazquez",
+    "age": 57,
+    "address": {
+        "street": "Amy Trafficway",
+        "city": "East Roberthaven",
+        "state": "Utah",
+        "zip": "09731"
+    },
+    "contact": {
+        "phone": "710-576-9146x123",
+        "servicePhone": "800995484"
+    },
+    "birthday": "1968-20-08",
+    "ip": "17.29.52.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Might property firm staff real.\nNotice control author help. Least son act blood situation door most.\nDebate look cold choice. Dinner take show else pressure bill point.",
+        "bio": "Safe campaign goal better return community. Skin experience vote Democrat lead very he.\nAsk despite series husband. Growth including girl life large executive chair."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
