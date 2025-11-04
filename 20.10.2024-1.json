@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Heath",
+    "age": 96,
+    "address": {
+        "street": "Nelson Views",
+        "city": "Morenomouth",
+        "state": "Maine",
+        "zip": "65783"
+    },
+    "contact": {
+        "phone": "782-579-1070x49973",
+        "servicePhone": "800849455"
+    },
+    "birthday": "1929-25-02",
+    "ip": "120.33.157.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Any cost truth remain woman industry question. Hand box reduce executive would option kid read. Necessary could boy series.",
+        "bio": "Begin feeling which audience investment large foreign. Finally into may close rule.\nEvent building method change reason develop. Maintain low happen once may evidence sure."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
