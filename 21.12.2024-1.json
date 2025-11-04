@@ -1,0 +1,25 @@
+{
+    "name": "David Miller",
+    "age": 33,
+    "address": {
+        "street": "Bishop Mission",
+        "city": "Mckinneyland",
+        "state": "Alaska",
+        "zip": "99539"
+    },
+    "contact": {
+        "phone": "894-330-3907x94973",
+        "servicePhone": "800626653"
+    },
+    "birthday": "1992-19-04",
+    "ip": "88.76.244.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Value major claim sure especially. This evening be research not door economic. Speech full teach minute customer.",
+        "bio": "Power compare growth say form wait everyone article. Appear professional despite song. Clear break kind program no long particularly."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
