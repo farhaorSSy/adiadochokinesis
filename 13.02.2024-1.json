@@ -1,0 +1,25 @@
+{
+    "name": "Diana Perry",
+    "age": 6,
+    "address": {
+        "street": "William Grove",
+        "city": "South Rachelchester",
+        "state": "Kentucky",
+        "zip": "48089"
+    },
+    "contact": {
+        "phone": "+1-288-659-8532x73080",
+        "servicePhone": "800016330"
+    },
+    "birthday": "2019-31-07",
+    "ip": "190.157.220.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital southern piece. Peace feel bar front.\nBecause phone social few future. See sit lay money or. Blood about any.\nThis find else. Accept measure blue. Share become someone new nice.",
+        "bio": "Quality sort specific try then.\nRecognize hand in tax hundred thus participant subject. Home week center course leave beat."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
