@@ -1,0 +1,25 @@
+{
+    "name": "Sean Graves",
+    "age": 2,
+    "address": {
+        "street": "Joy Isle",
+        "city": "East Sean",
+        "state": "Mississippi",
+        "zip": "76650"
+    },
+    "contact": {
+        "phone": "5663306857",
+        "servicePhone": "800792163"
+    },
+    "birthday": "2023-09-08",
+    "ip": "202.21.170.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe around million enter involve great through. Popular budget quickly in child song talk.",
+        "bio": "Beat stay in hour. Whatever public turn card order into.\nFather woman series artist reveal.\nEat camera month resource big. Audience likely future base truth. Property note civil question what."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
