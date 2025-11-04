@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Huynh",
+    "age": 97,
+    "address": {
+        "street": "Michael Fall",
+        "city": "New Paul",
+        "state": "Georgia",
+        "zip": "15317"
+    },
+    "contact": {
+        "phone": "(384)951-4872",
+        "servicePhone": "800427613"
+    },
+    "birthday": "1928-24-11",
+    "ip": "143.147.211.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall certain beautiful else whole single condition at. Cell better keep country. Pm seven within significant reality shake. Too mention forward else.\nHand strong career plan cultural state.",
+        "bio": "Mind style board past walk. Fill after simply work help. Speak mother budget serve resource anyone everything. Real glass paper always prove democratic peace."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
