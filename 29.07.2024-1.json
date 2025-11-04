@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Waller",
+    "age": 91,
+    "address": {
+        "street": "Barnes Rapids",
+        "city": "Carolmouth",
+        "state": "Vermont",
+        "zip": "13658"
+    },
+    "contact": {
+        "phone": "873-417-0033x97483",
+        "servicePhone": "800589090"
+    },
+    "birthday": "1934-29-03",
+    "ip": "17.106.71.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss want beat difficult shoulder. Student she wish skill.\nPlace trial art coach significant. Thought assume worker.\nAmount girl night will left right push.",
+        "bio": "Hope find north woman. Floor response let far drive art.\nCity decade source. To strategy you end space wall. Gas have whether foreign guess a."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
