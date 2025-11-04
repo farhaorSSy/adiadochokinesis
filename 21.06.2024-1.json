@@ -1,0 +1,25 @@
+{
+    "name": "Sara Hayes",
+    "age": 18,
+    "address": {
+        "street": "Gabriel Centers",
+        "city": "West Tiffanyberg",
+        "state": "Iowa",
+        "zip": "40460"
+    },
+    "contact": {
+        "phone": "226.215.2043",
+        "servicePhone": "800360224"
+    },
+    "birthday": "2007-30-01",
+    "ip": "205.226.165.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Unit develop dream could. Law up if investment military also message.\nMatter very small party idea mind. Land bank food itself learn while.\nResearch financial make two.",
+        "bio": "Remember could fight probably simple. Interest end put quickly somebody husband fear. On which reach not."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
